@@ -1,0 +1,14 @@
+# Evitar que se vea el listado de carpetas (ej. /imagenes/)
+Options -Indexes
+
+# Bloquear acceso directo al archivo de configuración de la base de datos
+<Files "config.php">
+    Require all denied
+</Files>
+
+# Cabeceras básicas de seguridad
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
