@@ -166,8 +166,10 @@ Sirve para prevenir ataques XSS (Cross-Site Scripting) al mostrar texto dinámic
 
 ## 📊 8. Control de Calidad: Pruebas y Rendimiento
 
-* **Pruebas Funcionales:** Verificación de envíos correctos y bloqueo de campos vacíos.
-* **Auditoría Lighthouse:** Puntuación de rendimiento \(\ge 85\), carga \(< 3\) segundos e imágenes optimizadas en WebP.
+* Puntajes generales: 95 en Rendimiento y 100 en las otras tres categorías (Accesibilidad, Prácticas recomendadas y SEO).   
+First Contentful Paint (1.6 s) y Speed Index (1.6 s): La página empieza a mostrarse rápido y en menos de 3 segundos.   
+Total Blocking Time (0 ms) y Cumulative Layout Shift (0): Cero bloqueos de interfaz y cero saltos visuales al cargar.   
+Largest Contentful Paint (2.8 s):
 
 ---
 
